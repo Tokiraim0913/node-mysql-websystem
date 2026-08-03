@@ -37,8 +37,10 @@ router.post('/', function (req, res, next) {
  const isAuth = req.isAuthenticated();
  const userId = req.user.id;
  const todo = req.body.add;
+ const urgency = req.body.urgency || '中';
+ const priority = req.body.priority || '中';
  knex("tasks")
-   .insert({user_id: userId, content: todo})
+   .insert({user_id: userId, content: todo, urgency: urgency, priority: priority})
    .then(function () {
      res.redirect('/')
    })

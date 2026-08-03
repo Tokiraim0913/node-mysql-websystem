@@ -6,3 +6,12 @@ body {
 a {
   color: #00B7FF;
 }
+
+.priority-high {
+  background-color: yellow;
+  color: black;
+}
+
+.urgency-high {
+  color: red;
+}
