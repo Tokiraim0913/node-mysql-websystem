@@ -6,3 +6,17 @@ body {
 a {
   color: #00B7FF;
 }
+
+.priority-high {
+  background-color: yellow;
+  color: black;
+}
+
+.urgency-high {
+  color: red;
+}
+
+.todo-content.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
